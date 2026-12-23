@@ -1,19 +1,6 @@
 # TraceMind 
 Full-stack infrastructure intelligence lab. FastAPI, SQLite, NumPy, scikit-learn, NetworkX and a responsive browser dashboard. No external API keys needed.
 
-## Start (Python 3.11 or 3.12)
-Windows PowerShell:
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python -m pytest -q
-python -m uvicorn main:app --host 127.0.0.1 --port 8000
-```
-Linux/macOS: replace activation with `source .venv/bin/activate`.
-Open http://127.0.0.1:8000. Swagger: http://127.0.0.1:8000/docs.
-Alternatively `docker compose up --build` (Docker Desktop required).
-
 ## Demo workflow
 1. Sign in as alice / operator-demo-2026.
 2. Inject connection leak, cache outage or slow payment.
