@@ -1,5 +1,5 @@
-# TraceMind 2.0
-Local full-stack infrastructure intelligence lab. FastAPI, SQLite, NumPy, scikit-learn, NetworkX and a responsive browser dashboard. No external API keys needed.
+# TraceMind 
+Full-stack infrastructure intelligence lab. FastAPI, SQLite, NumPy, scikit-learn, NetworkX and a responsive browser dashboard. No external API keys needed.
 
 ## Start (Python 3.11 or 3.12)
 Windows PowerShell:
